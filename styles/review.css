@@ -29,6 +29,10 @@
 
 body {
     margin: 0;
+    min-height: 100vh;
+    min-height: 100dvh; /* mobile browsers with a moving address bar */
+    display: flex;
+    flex-direction: column;
     font-family: var(--font-body);
     color: var(--color-text);
     background-color: var(--color-bg);
@@ -67,36 +71,36 @@ header h1 {
 
 /* ---------- Confirmation card ---------- */
 main {
-    padding: 3px;
-}
-
-main > * {
-    max-width: 710px;
+    flex: 1; /* fills the space between header and footer */
+    display: flex;
+    align-items: center; /* vertical centre */
+    justify-content: center; /* horizontal centre */
+    padding: 16px 3px;
 }
 
 .confirmation {
+    width: 100%;
+    max-width: 710px;
     background-color: var(--color-surface);
     border: 1px solid var(--color-primary);
     border-radius: 4px;
     padding: 20px;
-    max-width: 710px;
-    margin: 12px auto 0;
     text-align: center;
+    display: flex;
+    flex-direction: column; /* title, message, counter stacked top to bottom */
+    align-items: center;
+    gap: 16px;
 }
 
 .confirmation h2 {
-    margin: 0 0 12px;
+    margin: 0;
     font-family: var(--font-heading);
     font-size: 1.6rem;
 }
 
 .confirmation p {
-    margin: 0 0 16px;
+    margin: 0;
     font-size: 1.05rem;
-}
-
-.confirmation p:last-child {
-    margin-bottom: 0;
 }
 
 #review-count {
@@ -115,7 +119,6 @@ footer {
     color: var(--color-bg);
     text-align: center;
     padding: 5px 0;
-    margin-top: 15px;
     font-size: 1.2rem;
 }
 
