@@ -120,8 +120,6 @@ select,
 input[type="date"],
 input[type="text"],
 textarea {
-    -webkit-appearance: none;
-    -moz-appearance: none;
     appearance: none;
     display: block;
     width: 650px;
@@ -217,8 +215,6 @@ textarea:focus-visible {
 
 /* ---------- Submit button ---------- */
 input[type="submit"] {
-    -webkit-appearance: none;
-    -moz-appearance: none;
     appearance: none;
     display: block;
     width: 650px;
@@ -235,7 +231,7 @@ input[type="submit"] {
 }
 
 input[type="submit"]:hover {
-    background-color: var(--color-primary);
+    background-color: var(--color-bg);
     border-color: var(--color-primary);
 }
 
