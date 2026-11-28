@@ -273,3 +273,51 @@ footer p {
     z-index: 9999;
     border-radius: 4px;
 }
+
+/* ---------- Responsive: small phones ---------- */
+@media (max-width: 500px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .logo svg {
+        width: 32px;
+        height: 32px;
+    }
+
+    form {
+        padding: 14px;
+    }
+
+    .rating label {
+        font-size: 1rem;
+        padding: 2px 4px;
+    }
+
+    footer {
+        font-size: 1rem;
+    }
+
+    #lastModified {
+        font-size: 1.1rem;
+    }
+}
+
+/* ---------- Responsive: tablets and desktops ---------- */
+@media (min-width: 765px) {
+    header {
+        padding: 20px 16px;
+    }
+
+    header h1 {
+        font-size: 2.5rem;
+    }
+
+    main {
+        padding: 24px 16px;
+    }
+
+    form {
+        padding: 32px;
+    }
+}
