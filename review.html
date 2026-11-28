@@ -18,25 +18,38 @@
         />
 
         <!-- CSS -->
-        <link rel="stylesheet" href="styles/form.css" />
+        <link rel="stylesheet" href="styles/review.css" />
 
         <!-- SCRIPTS -->
         <script src="scripts/getdates.js" defer></script>
         <script src="scripts/viewport.js" defer></script>
-        <script src="scripts/form.js" defer></script>
+        <script src="scripts/review.js" defer></script>
     </head>
 
     <body>
         <!-- HEADER HERE -->
         <header>
-            <h1>Course Proposal</h1>
-            <h2>Designing Web Forms</h2>
+            <div class="header-inner">
+                <div class="logo" aria-hidden="true">
+                    <svg width="40" height="40" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                        <rect class="logo-brownie" x="6" y="10" width="28" height="22" rx="4" />
+                        <ellipse class="logo-oat" cx="14" cy="18" rx="3.5" ry="2" transform="rotate(-25 14 18)" />
+                        <ellipse class="logo-oat" cx="24" cy="16" rx="3.5" ry="2" transform="rotate(20 24 16)" />
+                        <ellipse class="logo-oat" cx="19" cy="25" rx="3.5" ry="2" transform="rotate(-10 19 25)" />
+                        <ellipse class="logo-oat" cx="28" cy="25" rx="3.5" ry="2" transform="rotate(30 28 25)" />
+                    </svg>
+                </div>
+                <div>
+                    <h1>Brownie Electronics</h1>
+                </div>
+            </div>
         </header>
 
         <!-- CONTENT HERE -->
         <main>
-            <h1>Product Review</h1>
+            <h2>Product Review</h2>
             <p>Thanks for giving an honest review about our products. Hope to have you again soon!</p>
+            <p>Reviews completed: <span id="review-count">0</span></p>
         </main>
 
         <footer>

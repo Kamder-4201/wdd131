@@ -1,0 +1,193 @@
+/* Review confirmation page */
+
+:root {
+    /* Fonts */
+    --font-heading: "Poppins", sans-serif;
+    --font-body: "DM Sans", sans-serif;
+    --font-code: "Source Code Pro", monospace;
+    /* Color pallete */
+    --color-primary: #552f00;
+    --color-bg: #fbf3e6;
+    --color-accent: #00552a;
+    --color-text: #2b1a0c;
+    --color-surface: #e8d5b5;
+}
+
+/* Logo SVG colors */
+.logo-brownie {
+    fill: var(--color-primary);
+}
+.logo-oat {
+    fill: var(--color-surface);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-body);
+    color: var(--color-text);
+    background-color: var(--color-bg);
+}
+
+/* ---------- Header ---------- */
+header {
+    background-color: var(--color-primary);
+    color: var(--color-bg);
+    padding: 12px 16px;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.logo {
+    display: flex;
+    flex: 0 0 auto;
+}
+
+.logo svg {
+    width: 40px;
+    height: 40px;
+}
+
+header h1 {
+    margin: 0;
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+/* ---------- Confirmation card ---------- */
+main {
+    padding: 3px;
+}
+
+main > * {
+    max-width: 710px;
+}
+
+.confirmation {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-primary);
+    border-radius: 4px;
+    padding: 20px;
+    max-width: 710px;
+    margin: 12px auto 0;
+    text-align: center;
+}
+
+.confirmation h2 {
+    margin: 0 0 12px;
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+}
+
+.confirmation p {
+    margin: 0 0 16px;
+    font-size: 1.05rem;
+}
+
+.confirmation p:last-child {
+    margin-bottom: 0;
+}
+
+#review-count {
+    display: inline-block;
+    min-width: 2ch;
+    padding: 2px 10px;
+    border-radius: 4px;
+    background-color: var(--color-primary);
+    color: var(--color-bg);
+    font-weight: 700;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    background-color: var(--color-primary);
+    color: var(--color-bg);
+    text-align: center;
+    padding: 5px 0;
+    margin-top: 15px;
+    font-size: 1.2rem;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+#lastModified {
+    color: yellow;
+    font-size: 1.3rem;
+}
+
+#viewport-size {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+
+    background-color: var(--color-text);
+    color: var(--color-bg);
+
+    padding: 5px 10px;
+
+    font-family: monospace;
+    font-size: 14px;
+
+    z-index: 9999;
+    border-radius: 4px;
+}
+
+/* ---------- Responsive: small phones ---------- */
+@media (max-width: 500px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .logo svg {
+        width: 32px;
+        height: 32px;
+    }
+
+    .confirmation {
+        padding: 14px;
+    }
+
+    .confirmation h2 {
+        font-size: 1.3rem;
+    }
+
+    footer {
+        font-size: 1rem;
+    }
+
+    #lastModified {
+        font-size: 1.1rem;
+    }
+}
+
+/* ---------- Responsive: tablets and desktops ---------- */
+@media (min-width: 765px) {
+    header {
+        padding: 20px 16px;
+    }
+
+    header h1 {
+        font-size: 2.5rem;
+    }
+
+    main {
+        padding: 24px 16px;
+    }
+
+    .confirmation {
+        padding: 32px;
+    }
+}
