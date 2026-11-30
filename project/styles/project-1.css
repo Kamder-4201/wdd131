@@ -10,3 +10,106 @@
   --color-text: #2b1a0c;
   --color-surface: #e8d5b5;
 }
+
+/* Header + footer: dark brown bars */
+.site-header,
+.site-footer {
+  background: #522d00;
+  color: #fff;
+  padding: 1.75rem 3rem;
+  border-radius: 8px;
+  margin: 0.5rem;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.brand { text-decoration: none; display: flex; gap: 0.5rem; align-items: center; }
+.site-header ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 1rem; }
+.site-header nav a { text-decoration: none; }
+.site-header nav a:hover { text-decoration: underline; }
+.site-footer { text-align: center; }
+
+/* BODY SECTION */
+body {
+  margin: 0;
+  font-family: var(--font-heading);
+  background: var(--color-bg);
+  color: var(--color-primary);
+  line-height: 1.5;
+}
+
+a { color: inherit; }
+
+.heroa,
+.herob {
+  background: var(--color-bg);
+  border: 1px solid var(--color-accent);
+  border-radius: 8px;
+  text-align: center;
+  padding: 1.75rem 3rem;
+  margin: 0.5rem 0.5rem 0.7rem 0.5rem;
+}
+
+h1, h2 { 
+    margin-top: 0;
+    color: var(--color-primary);
+}
+
+p {
+    color: var(--color-text);
+} 
+
+
+.button {
+  display: inline-block;
+  background: var(--color-accent);
+  color: var(--color-bg);
+  padding: 0.6rem 1.25rem;
+  border-radius: 6px;
+  text-decoration: none;
+}
+.button:hover { background: var(--color-accent); }
+
+/* FOOTER */
+footer {
+  background-color: var(--color-primary);
+  color: var(--color-bg);
+  text-align: center;
+  font-size: 1.2rem;
+  margin: 0.5rem;
+  padding: .5rem 0.75rem;
+  border-radius: 8px;
+}
+
+footer p {
+  margin: 5px 0;
+  color: var(--color-bg);
+}
+
+#lastModified {
+  color: yellow;
+  font-size: 1.4rem;
+}
+
+#viewport-size {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+
+  background-color: var(--color-text);
+  color: var(--color-bg);
+
+  padding: 5px 10px;
+
+  font-family: monospace;
+  font-size: 14px;
+
+  z-index: 9999;
+  border-radius: 4px;
+}
