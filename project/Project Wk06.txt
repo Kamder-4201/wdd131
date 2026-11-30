@@ -1,0 +1,3 @@
+1st page: recipe
+2nd page: gallery 
+3rd page: review of recipe

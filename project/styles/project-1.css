@@ -1,0 +1,12 @@
+:root {
+  /* Fonts */
+  --font-heading: "Poppins", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+  --font-code: "Source Code Pro", monospace;
+  /* Color pallete */
+  --color-primary: #552f00;
+  --color-bg: #fbf3e6;
+  --color-accent: #00552a;
+  --color-text: #2b1a0c;
+  --color-surface: #e8d5b5;
+}
