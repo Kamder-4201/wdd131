@@ -49,16 +49,20 @@ a { color: inherit; }
 .heroa,
 .herob {
   background: var(--color-bg);
-  border: 1px solid var(--color-accent);
+  border: 1px solid var(--color-surface);
   border-radius: 8px;
   text-align: center;
   padding: 1.75rem 3rem;
   margin: 0.5rem 0.5rem 0.7rem 0.5rem;
 }
 
-h1, h2 { 
-    margin-top: 0;
+h1 { 
+    margin: 0 0 1rem;
     color: var(--color-primary);
+    font-weight: 600;
+    font-family: var(--font-heading);
+    border-bottom: 3px solid var(--color-accent);
+    display: inline-block;   /* shrinks the box to the text width */
 }
 
 p {
