@@ -22,8 +22,10 @@
     <!-- CSS -->
     <link rel="stylesheet" href="styles/project-1.css">
     <!-- SCRIPTS -->
-    <script src="../scripts/getdates.js" defer></script>
-    <script src="../scripts/viewport.js" defer></script>
+    <script src="scripts/gallery-pux.js" defer></script>
+    <script src="scripts/getdates.js" defer></script>
+    <script src="scripts/viewport.js" defer></script>
+
 </head>
 
 <body>
@@ -45,18 +47,29 @@
     <main id="top">
         <!-- Hero -->
         <section class="heroa">
-            <h1>Chewy Oatmeal Brownie</h1>
-            <p>A simple, no-fuss middle ground with a crisp, crackly top and a soft, chewy bite.</p>
-            <a class="button" href="#recipe">See the recipe</a>
+            <div class="hero-text">
+                <h1>Chewy Oatmeal Brownie</h1>
+                <p>A simple, no-fuss middle ground with a crisp, crackly top and a soft, chewy bite.</p>
+                <a class="button" href="#recipe">See the recipe</a>
+            </div>
+            <div class="hero-photos" data-style="chewy"></div>
         </section>
 
         <section class="herob">
-            <h1>Fudgy Oatmeal Brownie</h1>
-            <p>A simple, no-fuss brownie with dense, rich, and moist with a gooey center..</p>
-            <a class="button" href="#recipe">See the recipe</a>
+            <div class="hero-text">
+                <h1>Fudgy Oatmeal Brownie</h1>
+                <p>A simple, no-fuss brownie that is dense, rich, and moist with a gooey center.</p>
+                <a class="button" href="#recipe">See the recipe</a>
+            </div>
+            <div class="hero-photos" data-style="fudgy"></div>
         </section>
 
     </main>
+
+    <dialog id="lightbox">
+        <button type="button" id="lightbox-close" aria-label="Close enlarged image">✕</button>
+        <img id="lightbox-img" src="" alt="">
+    </dialog>
 
     <footer>
         <p>&copy; <span id="currentyear"></span>🌴 Jeff Bernard Candelario 👒 Philippines</p>
