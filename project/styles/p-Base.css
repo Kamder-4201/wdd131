@@ -17,6 +17,10 @@
     --color-surface: #e8d5b5;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 /* ==========================================
    SITE NAMING (logo + site name)
    ========================================== */
