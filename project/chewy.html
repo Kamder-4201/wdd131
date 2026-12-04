@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <!-- /* AI ASSISTED, USING PRETTIER EXTENSION */ -->
+    <!-- /* AI ASSISTED, USING PRETTIER EXTENSION */ -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Brownie Oat fusion</title>
+    <meta name="description"
+        content="Developer Introduction: Welcome Strangers to my attempt at WDD131 Project Base, created by Kamder-4201">
+    <meta name="author" content="Jeff Bernard Candelario">
+    <link rel="icon" type="images/x-icon" href="images/fav.svg">
+
+    <!-- FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/p-Base.css">
+    <link rel="stylesheet" href="styles/p-Recipe.css">
+    <!-- SCRIPTS -->
+    <script src="scripts/project-nav.js" defer></script>
+    <script src="scripts/gallery-pux.js" defer></script>
+    <script src="scripts/getdates.js" defer></script>
+    <script src="scripts/viewport.js" defer></script>
+
+</head>
+
+<body>
+    <!-- Header / navigation -->
+    <header class="site-header">
+        <a class="brand" href="#top">
+            <span class="logo" aria-hidden="true">🍫🧇</span>
+            <span class="site-name">Brownie Oat fusion</span>
+        </a>
+
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">☰</button>
+
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#recipe">Recipe</a></li>
+                <li><a href="#review">Review</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="recipe-hero">
+            <div>
+                <h1>Chewy Oatmeal Brownie Recipe</h1>
+                <p>A simple, no-fuss brownie with oats folded in. Ready in about an hour.</p>
+                <a class="button" href="#recipe">See the recipe</a>
+            </div>
+            <div class="hero-photos" data-style="chewy"></div>
+        </section>
+
+        <!-- Ingredients + Method -->
+        <div class="recipe-grid" id="recipe">
+            <section class="card">
+                <h2>Ingredients</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Name</th>
+                            <th scope="col">Quantity</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Rolled oats</td><td>1 cup</td></tr>
+                        <tr><td>All-purpose flour</td><td>1/2 cup</td></tr>
+                        <tr><td>Cocoa powder</td><td>1/3 cup</td></tr>
+                        <tr><td>Butter, melted</td><td>1/2 cup</td></tr>
+                        <tr><td>Sugar</td><td>3/4 cup</td></tr>
+                        <tr><td>Eggs</td><td>2</td></tr>
+                        <tr><td>Vanilla extract</td><td>1 tsp</td></tr>
+                        <tr><td>Salt</td><td>1/4 tsp</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="card method">
+                <h2>Method</h2>
+
+                <div class="method-body">
+                    <div class="steps">
+                        <h3>Steps</h3>
+                        <ol>
+                            <li>Heat the oven to 175°C (350°F).</li>
+                            <li>Whisk the melted butter, sugar, eggs and vanilla until smooth.</li>
+                            <li>Sift in the flour, cocoa and salt, then mix until just combined.</li>
+                            <li>Fold in the oats.</li>
+                            <li>Pour into the pan and bake for 25 to 30 minutes.</li>
+                            <li>Cool in the pan before slicing.</li>
+                        </ol>
+                    </div>
+
+                    <aside class="prep">
+                        <p class="prep-times">
+                            <strong>Prep:</strong> 15 min<br>
+                            <strong>Bake:</strong> 25 to 30 min<br>
+                            <strong>Makes:</strong> 9 squares
+                        </p>
+                        <h3>Before you start</h3>
+                        <ul>
+                            <li>Melt the butter and let it cool slightly.</li>
+                            <li>Line a square pan with baking paper.</li>
+                            <li>Measure out all the ingredients.</li>
+                        </ul>
+                    </aside>
+                </div>
+            </section>
+        </div>
+
+        <!-- Tips -->
+        <section class="card tips">
+            <h2>Tips</h2>
+            <ul>
+                <li>Oat type: rolled oats give a chewier bite than quick oats.</li>
+                <li>When to fold in: add the oats last, and stop mixing as soon as they're combined.</li>
+                <li>Baking time: pull the pan out when a toothpick has a few moist crumbs on it.</li>
+            </ul>
+        </section>
+    </main>
+
+    <dialog id="lightbox">
+        <button type="button" id="lightbox-close" aria-label="Close enlarged image">✕</button>
+        <img id="lightbox-img" src="" alt="">
+    </dialog>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span>🌴 Jeff Bernard Candelario 👒 Philippines</p>
+        <p>Last Modified: <span id="lastModified"></span></p>
+        <div id="viewport-size">Width: <span></span>px</div>
+    </footer>
+</body>
+
+</html>

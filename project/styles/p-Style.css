@@ -11,17 +11,26 @@
     --color-surface: #e8d5b5;
 }
 
-/* Header + footer: dark brown bars */
-.site-header,
-.site-footer {
+/* ==========================================
+   SITE NAMING (logo + site name)
+   ========================================== */
+.brand {
+    text-decoration: none;
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+/* ==========================================
+   HEADER
+   ========================================== */
+.site-header {
     background: var(--color-primary);
     color: var(--color-bg);
     padding: 1.75rem 3rem;
     border-radius: 8px;
     margin: 0.5rem;
-}
 
-.site-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -29,12 +38,9 @@
     gap: 0.5rem;
 }
 
-.brand {
-    text-decoration: none;
-    display: flex;
-    gap: 0.5rem;
-    align-items: center;
-}
+/* ==========================================
+   NAV
+   ========================================== */
 .site-header ul {
     list-style: none;
     margin: 0;
@@ -42,17 +48,30 @@
     display: flex;
     gap: 1rem;
 }
+
+/* SITE NAV BUTTONS */
 .site-header nav a {
+    display: inline-block;          /* so padding actually takes space */
+    padding: 8px 20px;
+    border-radius: 999px;           /* oval/pill shape */
     text-decoration: none;
-}
-.site-header nav a:hover {
-    text-decoration: underline;
-}
-.site-footer {
-    text-align: center;
+    background: transparent;
+    transition: background-color 0.15s ease, color 0.15s ease;
+    font-weight: 600;
 }
 
-/* BODY SECTION */
+.site-header nav a:hover {
+    background-color: var(--color-accent);   /* light highlight */
+}
+
+.site-header nav a:active {
+    background-color: var(--color-surface);
+    color: var(--color-text);
+}
+
+/* ==========================================
+   BODY SECTION
+   ========================================== */
 body {
     margin: 0;
     font-family: var(--font-heading);
@@ -65,6 +84,20 @@ a {
     color: inherit;
 }
 
+h1 {
+    margin: 0 0 1rem;
+    color: var(--color-primary);
+    font-weight: 600;
+    font-family: var(--font-heading);
+    border-bottom: 3px solid var(--color-accent);
+    display: inline-block; /* shrinks the box to the text width */
+}
+
+p {
+    color: var(--color-text);
+}
+
+/* HERO CARDS */
 .heroa,
 .herob {
     background: var(--color-bg);
@@ -83,6 +116,29 @@ a {
     text-align: left;
 }
 
+/* RECIPE BUTTON HERO CARD */
+.button {
+    display: inline-block;
+    background: var(--color-accent);
+    color: var(--color-bg);
+    padding: 0.6rem 1.25rem;
+    border-radius: 999px;            /* oval/pill, matches the nav */
+    text-decoration: none;
+    transition: background-color 0.15s ease, color 0.15s ease;
+    font-weight: 400;
+}
+
+.button:hover,
+.button:focus-visible {
+    background-color: var(--color-primary);   /* dark brown */
+}
+
+.button:active {
+    background-color: var(--color-surface);   /* same pressed look as the nav */
+    color: var(--color-text);
+}
+
+/* HERO IMAGE CARDS - CLICK ON BEHAVIOUR */
 .hero-photos {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -94,43 +150,11 @@ a {
     aspect-ratio: 4 / 3;
     object-fit: cover;
     border-radius: 8px;
-}
-
-h1 {
-    margin: 0 0 1rem;
-    color: var(--color-primary);
-    font-weight: 600;
-    font-family: var(--font-heading);
-    border-bottom: 3px solid var(--color-accent);
-    display: inline-block; /* shrinks the box to the text width */
-}
-
-p {
-    color: var(--color-text);
-}
-
-.button {
-    display: inline-block;
-    background: var(--color-accent);
-    color: var(--color-bg);
-    padding: 0.6rem 1.25rem;
-    border-radius: 6px;
-    text-decoration: none;
-}
-.button:hover {
-    background: var(--color-accent);
-}
-
-/* HERO IMAGE CARDS - CLICK ON BEHAVIOUR */
-.hero-photos img {
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
-    border-radius: 8px;
     border: 2.5px solid var(--color-surface); /* new: thin colored border */
     cursor: zoom-in; /* shows it's clickable */
 }
 
+/* LIGHTBOX */
 #lightbox {
     border: none;
     padding: 0;
@@ -168,7 +192,18 @@ p {
     cursor: pointer;
 }
 
-/* FOOTER */
+/* ==========================================
+   FOOTER
+   ========================================== */
+.site-footer {
+    background: var(--color-primary);
+    color: var(--color-bg);
+    padding: 1.75rem 3rem;
+    border-radius: 8px;
+    margin: 0.5rem;
+    text-align: center;
+}
+
 footer {
     background-color: var(--color-primary);
     color: var(--color-bg);
@@ -187,6 +222,7 @@ footer p {
 #lastModified {
     color: yellow;
     font-size: 1.4rem;
+    font-weight: 400;
 }
 
 #viewport-size {

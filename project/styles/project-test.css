@@ -11,26 +11,17 @@
     --color-surface: #e8d5b5;
 }
 
-/* ==========================================
-   SITE NAMING (logo + site name)
-   ========================================== */
-.brand {
-    text-decoration: none;
-    display: flex;
-    gap: 0.5rem;
-    align-items: center;
-}
-
-/* ==========================================
-   HEADER
-   ========================================== */
-.site-header {
+/* Header + footer: dark brown bars */
+.site-header,
+.site-footer {
     background: var(--color-primary);
     color: var(--color-bg);
-    padding: 1.5rem 3rem;
+    padding: 1.75rem 3rem;
     border-radius: 8px;
     margin: 0.5rem;
+}
 
+.site-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -38,9 +29,12 @@
     gap: 0.5rem;
 }
 
-/* ==========================================
-   NAV
-   ========================================== */
+.brand {
+    text-decoration: none;
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
 .site-header ul {
     list-style: none;
     margin: 0;
@@ -69,9 +63,12 @@
     color: var(--color-text);
 }
 
-/* ==========================================
-   BODY SECTION
-   ========================================== */
+/* SITE FOOTER */
+.site-footer {
+    text-align: center;
+}
+
+/* BODY SECTION */
 body {
     margin: 0;
     font-family: var(--font-heading);
@@ -84,20 +81,6 @@ a {
     color: inherit;
 }
 
-h1 {
-    margin: 0 0 1rem;
-    color: var(--color-primary);
-    font-weight: 600;
-    font-family: var(--font-heading);
-    border-bottom: 3px solid var(--color-accent);
-    display: inline-block; /* shrinks the box to the text width */
-}
-
-p {
-    color: var(--color-text);
-}
-
-/* HERO CARDS */
 .heroa,
 .herob {
     background: var(--color-bg);
@@ -116,6 +99,31 @@ p {
     text-align: left;
 }
 
+.hero-photos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem;
+}
+
+.hero-photos img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+h1 {
+    margin: 0 0 1rem;
+    color: var(--color-primary);
+    font-weight: 600;
+    font-family: var(--font-heading);
+    border-bottom: 3px solid var(--color-accent);
+    display: inline-block; /* shrinks the box to the text width */
+}
+
+p {
+    color: var(--color-text);
+}
 /* RECIPE BUTTON HERO CARD */
 .button {
     display: inline-block;
@@ -139,12 +147,6 @@ p {
 }
 
 /* HERO IMAGE CARDS - CLICK ON BEHAVIOUR */
-.hero-photos {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 0.75rem;
-}
-
 .hero-photos img {
     width: 100%;
     aspect-ratio: 4 / 3;
@@ -154,7 +156,6 @@ p {
     cursor: zoom-in; /* shows it's clickable */
 }
 
-/* LIGHTBOX */
 #lightbox {
     border: none;
     padding: 0;
@@ -192,18 +193,7 @@ p {
     cursor: pointer;
 }
 
-/* ==========================================
-   FOOTER
-   ========================================== */
-.site-footer {
-    background: var(--color-primary);
-    color: var(--color-bg);
-    padding: 1.75rem 3rem;
-    border-radius: 8px;
-    margin: 0.5rem;
-    text-align: center;
-}
-
+/* FOOTER */
 footer {
     background-color: var(--color-primary);
     color: var(--color-bg);
