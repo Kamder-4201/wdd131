@@ -1,0 +1,18 @@
+Tips you can use
+Chewy: start checking at 25 minutes, because the longer bake can dry them out. Keep the oats whole for the chewy bite.
+Fudgy: the grinding step is what keeps them dense and smooth instead of oaty. Don't overbake, and cool fully so they set.
+Before you submit
+
+These are community recipes, so if your project needs credit, add a line like "Adapted from Food.com" to each page. If you'd rather use a different source or your own family recipe, send it and I'll adapt the tables and steps.
+
+Quick test
+Replace the rows, steps, and prep box on each page.
+Check that the ingredients table still has two columns and the prep box has four lines.
+Check at about 500px that the cards still stack.
+
+
+Chewy:
+https://www.food.com/recipe/chewy-oatmeal-brownies-52535
+
+Fudgy: 
+https://www.food.com/recipe/fudgy-oatmeal-brownies-196479
