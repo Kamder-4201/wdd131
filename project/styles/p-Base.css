@@ -225,6 +225,7 @@ p {
 }
 
 footer {
+    position: relative;
     background-color: var(--color-primary);
     color: var(--color-bg);
     text-align: center;
@@ -236,6 +237,35 @@ footer {
 
 footer p {
     margin: 5px 0;
+    color: var(--color-bg);
+}
+
+.footer-btn {
+    position: absolute;
+    left: 1rem;                    /* distance from the left edge */
+    top: 50%;
+    transform: translateY(-50%);   /* centers it vertically */
+    padding: 0.5rem 1rem;
+    background-color: var(--color-bg);
+    color: var(--color-primary);
+    text-decoration: none;
+    font-size: .75rem;
+    border-radius: 15px;
+    font-weight: 600;
+}
+
+@media (max-width: 700px) {
+    .footer-btn {
+        position: static;
+        display: inline-block;
+        transform: none;
+        margin: 0.5rem 0;
+    }
+}
+
+.footer-btn:hover,
+.footer-btn:focus-visible {
+    background-color: var(--color-accent);
     color: var(--color-bg);
 }
 

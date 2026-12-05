@@ -3,13 +3,15 @@ main {
 }
 
 form {
+    box-sizing: border-box;   /* max-width now includes padding + border */
     background-color: var(--color-surface);
     border: 1px solid var(--color-primary);
     border-radius: 4px;
     padding: 20px;
-    max-width: 710px;
+    max-width: 700px;         /* 650 fields + 40 padding + 2 border */
     margin: 0 auto;
 }
+
 
 form p {
     margin: 0 0 24px;
