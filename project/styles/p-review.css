@@ -1,0 +1,216 @@
+main {
+    padding: 3px;
+}
+
+form {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-primary);
+    border-radius: 4px;
+    padding: 20px;
+    max-width: 710px;
+    margin: 0 auto;
+}
+
+form p {
+    margin: 0 0 24px;
+    font-weight: 600;
+}
+
+label,
+legend {
+    display: block;
+    font-weight: 700;
+    font-size: 1.05rem;
+    margin-bottom: 6px;
+}
+
+fieldset {
+    border: none;
+    margin: 0 0 24px;
+    padding: 0;
+    min-width: 0;
+}
+
+legend {
+    padding: 0;
+    margin-bottom: 4px;
+}
+
+legend em {
+    display: block;
+}
+
+.optional {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+/* ---------- Text-like inputs (650px, never wider than the screen) ---------- */
+select,
+input[type="date"],
+input[type="text"],
+textarea {
+    box-sizing: border-box;
+    appearance: none;
+    display: block;
+    width: 650px;
+    max-width: 100%;
+    padding: 10px;
+    font-family: inherit;
+    font-size: 1rem;
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    border: 1px solid var(--color-primary);
+    border-radius: 0;
+}
+
+/* iOS collapses date inputs once appearance is removed */
+input[type="date"] {
+    min-height: 44px;
+}
+
+/* appearance: none removes the dropdown arrow, so draw our own (stroke = --color-primary) */
+select {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23552f00' stroke-width='2'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    padding-right: 36px;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* ---------- Star rating ---------- */
+.rating {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 650px;
+}
+
+.rating legend {
+    flex: 0 0 100%;
+    width: 100%;
+    margin-bottom: 2px;
+}
+
+.rating div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.rating label {
+    font-weight: 400;
+    font-size: 1.2rem;
+    margin-bottom: 4px;
+    padding: 2px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: var(--color-primary); /* #552f00 */
+    color: #ffc800;                         /* bright gold */
+}
+
+/* ---------- Radio + checkbox (native look, just sized) ---------- */
+input[type="radio"],
+input[type="checkbox"] {
+    flex: 0 0 auto;
+    width: 25px;
+    height: 25px;
+    margin: 0;
+    accent-color: var(--color-accent);
+    cursor: pointer;
+}
+
+/* Features: checkbox then label on one line */
+.features div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 6px;
+}
+
+.features label {
+    margin: 0;
+}
+
+/* ---------- Focus (keyboard users) ---------- */
+select:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 2px;
+}
+
+/* Hide placeholder text while the box is active */
+input:focus::placeholder,
+textarea:focus::placeholder {
+    color: transparent;
+}
+
+/* ---------- Submit button & Animation---------- */
+.submit-wrap {
+    position: relative;
+    height: 80px;
+    max-width: 650px;
+}
+
+.submit-btn,
+.progress-bar,
+.tick {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.submit-btn {
+    box-sizing: border-box;
+    width: 100%;
+    height: 54px;
+    padding: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--color-bg);
+    background-color: var(--color-accent);
+    border: 1px solid var(--color-accent);
+    border-radius: 16px;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.submit-btn:disabled {
+    background-color: var(--color-surface);
+}
+
+.progress-bar {
+    width: 0;
+    height: 10px;
+    border-radius: 200px;
+    background-color: var(--color-accent);
+    pointer-events: none;
+}
+
+.tick {
+    width: 30px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.check {
+    fill: none;
+    stroke: var(--color-bg);
+    stroke-width: 4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}

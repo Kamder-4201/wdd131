@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+
+    <head>
+        <!-- /* AI ASSISTED, USING PRETTIER EXTENSION */ -->
+        <!-- /* AI ASSISTED, USING PRETTIER EXTENSION */ -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>The Brownie Oat fusion</title>
+        <meta name="description"
+            content="Developer Introduction: Welcome Strangers to my attempt at WDD131 Project Base, created by Kamder-4201">
+        <meta name="author" content="Jeff Bernard Candelario">
+        <link rel="icon" type="images/x-icon" href="images/fav.svg">
+
+        <!-- FONTS -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap"
+            rel="stylesheet">
+
+        <!-- CSS -->
+        <link rel="stylesheet" href="styles/p-Base.css">
+        <link rel="stylesheet" href="styles/p-review.css">
+        <!-- SCRIPTS -->
+        <script src="scripts/project-nav.js" defer></script>
+        <script src="scripts/getdates.js" defer></script>
+        <script src="scripts/viewport.js" defer></script>
+        <script src="scripts/p-form.js" defer></script>
+        <script src="scripts/button-vfx.js" defer></script>
+
+    </head>
+
+    <body>
+        <!-- Header / navigation -->
+        <header class="site-header">
+            <a class="brand" href="#top">
+                <span class="logo" aria-hidden="true">🍫🧇</span>
+                <span class="site-name">Brownie Oat fusion</span>
+            </a>
+
+            <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu"
+                aria-label="Toggle navigation">☰</button>
+
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="project.html">Home</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <form action="confirm.html" method="get">
+                <p>Fields marked * are required.</p>
+                <!-- Product Name -->
+                <p>
+                    <label for="product">Product Name *</label>
+                    <select id="product" name="product" required>
+                        <option value="" disabled selected>Select a Product ...</option>
+                        <!-- remaining options are added by the script below -->
+                    </select>
+                </p>
+
+                <!-- Overall Rating -->
+                <fieldset class="rating">
+                    <legend>Overall Rating</legend>
+
+                    <div>
+                        <label for="rating1">&star;</label>
+                        <input type="radio" id="rating1" name="rating" value="1" required>
+                    </div>
+                    <div>
+                        <label for="rating2">&star;&star;</label>
+                        <input type="radio" id="rating2" name="rating" value="2" required>
+                    </div>
+                    <div>
+                        <label for="rating3">&star;&star;&star;</label>
+                        <input type="radio" id="rating3" name="rating" value="3" required>
+                    </div>
+                    <div>
+                        <label for="rating4">&star;&star;&star;&star;</label>
+                        <input type="radio" id="rating4" name="rating" value="4" required>
+                    </div>
+                    <div>
+                        <label for="rating5">&star;&star;&star;&star;&star;</label>
+                        <input type="radio" id="rating5" name="rating" value="5" required>
+                    </div>
+                </fieldset>
+
+                <!-- Date of Review -->
+                <p>
+                    <label for="review-date">Date of Review *</label>
+                    <input type="date" id="review-date" name="review-date" required>
+                </p>
+
+                <!-- Recipe Results -->
+                <fieldset class="features">
+                    <legend>
+                        How did your Oatmeal Brownies turn out?
+                        <em>(Check all that apply)</em>
+                    </legend>
+    <!-- CHANGE CHECKBOX NAMES AS NEEDED -->
+                    <div>
+                        <input type="checkbox" id="accurate bake time" name="features" value="accurate bake time">
+                        <label for="accurate bake time">Accurate Bake Time</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="sweetness" name="features" value="sweetness">
+                        <label for="sweetness">Good Flavor Balance</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="performance" name="features" value="performance">
+                        <label for="performance">Held together well when sliced</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="texture" name="features" value="texture">
+                        <label for="texture">Moist, not dry</label>
+                    </div>
+                </fieldset>
+
+                <!-- Written Review -->
+                <p>
+                    <label for="review-text">Written Review *</label>
+                    <textarea id="review-text" name="review-text" rows="6" placeholder="Text Entry" required></textarea>
+                </p>
+
+                <!-- User Name (optional) -->
+                <p>
+                    <label for="user-name">Your Name <span class="optional">(Optional)</span></label>
+                    <input type="text" id="user-name" name="user-name" placeholder="~John Snow~">
+                </p>
+
+                <!-- Submit -->
+                <div class="submit-wrap">
+                    <button type="submit" class="submit-btn">
+                        <span class="submit-text">Post Review</span>
+                    </button>
+                    <div class="progress-bar"></div>
+                    <svg class="tick" viewBox="0 0 25 30" aria-hidden="true">
+                        <path class="check" d="M2,19.2C5.9,23.6,9.4,28,9.4,28L23,2" />
+                    </svg>
+                </div>
+            </form>
+        </main>
+
+        <footer>
+            <p>&copy; <span id="currentyear"></span>🌴 Jeff Bernard Candelario 👒 Philippines</p>
+            <p>Last Modified: <span id="lastModified"></span></p>
+            <div id="viewport-size">Width: <span></span>px</div>
+        </footer>
+    </body>
+
+</html>
