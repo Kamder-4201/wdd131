@@ -19,7 +19,7 @@ form.addEventListener("submit", async function (event) {
     event.preventDefault(); // wait for the animation
     button.disabled = true; // no double submits
 
-    const barWidth = Math.min(300, wrap.offsetWidth) + "px";
+    const barWidth = `${Math.min(300, wrap.offsetWidth)}px`;
     const length = check.getTotalLength();
     check.style.strokeDasharray = length;
     check.style.strokeDashoffset = length; // hide the tick line
