@@ -40,6 +40,8 @@
     justify-content: start;             /* pack them to the left */
     column-gap: 3rem;
     align-items: start;
+    font-family: var(--font-body);
+    font-weight: 600;
 }
 
 .steps h3 {
@@ -48,6 +50,8 @@
 
 .prep {
     margin-bottom: 0;   /* no longer stacked above the steps */
+    font-family: var(--font-body);
+    font-weight: 600;
 }
 
 /* Shared card look */

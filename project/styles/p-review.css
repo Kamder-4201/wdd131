@@ -59,7 +59,7 @@ textarea {
     width: 650px;
     max-width: 100%;
     padding: 10px;
-    font-family: inherit;
+    font-family: var(--font-body);
     font-size: 1rem;
     color: var(--color-text);
     background-color: var(--color-bg);
